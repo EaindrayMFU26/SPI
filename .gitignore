@@ -1,0 +1,12 @@
+# STM32CubeIDE build output, recreated by every build
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
